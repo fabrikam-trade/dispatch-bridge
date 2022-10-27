@@ -6,7 +6,7 @@ using Contoso.Platform;
 
 var peer = Environment.GetEnvironmentVariable("DISPATCH_PEER") ?? "wms-export.fabrikam.example:8443";
 var interval = TimeSpan.FromSeconds(
-    int.TryParse(Environment.GetEnvironmentVariable("DISPATCH_POLL_SECONDS"), out var s) ? s : 15);
+    int.TryParse(Environment.GetEnvironmentVariable("DISPATCH_POLL_SECONDS"), out var s) ? s : 45);
 
 using var platform = new PlatformClient("dispatch-bridge");
 
